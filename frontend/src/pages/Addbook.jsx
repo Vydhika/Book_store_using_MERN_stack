@@ -28,7 +28,7 @@ const Addbook = () => {
             alert("All fields are required");
         }else{
             const response = await axios.post(
-                "http://localhost:1000/api/v1/add-book", Data, { headers }
+                "https://book-store-using-mern-stack-fj05.onrender.com/api/v1/add-book", Data, { headers }
             );
             setData({
                 url: "",
