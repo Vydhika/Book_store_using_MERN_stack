@@ -19,8 +19,9 @@ app.use("/api/v1",Cart);
 app.use("/api/v1",Order);
 
 //creating port
-app.listen(process.env.PORT,()=>{
-    console.log(`Server started at port ${process.env.PORT}`);
+const PORT = process.env.PORT || 1000;
+app.listen(PORT,()=>{
+    console.log(`Server started at port ${PORT}`);
 });
 
 
